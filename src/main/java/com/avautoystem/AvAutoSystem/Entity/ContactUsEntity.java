@@ -18,7 +18,7 @@ public class ContactUsEntity {
     @Column(nullable = false)
     private String email;
 
-    @Column(nullable = false)
+    @Column(nullable = true)
     private String phone_number;
 
     @Column(nullable = false)
