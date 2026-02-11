@@ -26,7 +26,7 @@ public class ServiceImplementation implements ServiceInterface {
     private GmailSenderService mailSender;
 
     @Override
-    public ResponseEntity<?> contactUs(ContactUsDto contactUsDto) {
+    public ResponseEntity<?> ContactUs(ContactUsDto contactUsDto) {
         LOGGER.printf(Level.INFO,"Contact us, Service Beginning");
 
         try {
